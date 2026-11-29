@@ -1,0 +1,44 @@
+.summaryCard{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid grey;
+    border-radius: 1rem;
+    padding: 10px 10px;
+    font-family: sans-serif;
+}
+
+.summaryCardTitle{
+    font-size: 1.5rem;
+}
+
+.summaryMidInfo{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.amountNumber{
+    font-size: 2rem;
+}
+.summaryMidInfo .percentage{
+    font-size: 0.75rem;
+    border: 1px solid gray;
+    border-radius: 2px;
+    padding: 2.5px 10px;
+}💴
+
+.summaryButtomInfo p{
+    font-size: 1.25rem;
+}
+.positiveValue{
+    color: green;
+}
+.zeroValue{
+    color: gray;;
+}
+.negativeValue{
+    color: red;
+}
+span{
+    color: gray;
+}
